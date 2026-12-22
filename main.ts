@@ -1,3 +1,3 @@
-// The program lives in run.mjs: Node strips types from main.ts at every
-// start, and keeping this file to one import line keeps that cost minimal.
+// Thin entrypoint shim: the real program is run.mjs, keeping this file
+// minimal so Node's type-stripping overhead stays as low as possible.
 import "./run.mjs";
